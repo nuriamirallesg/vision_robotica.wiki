@@ -53,9 +53,11 @@ Al hacerlo de esta manera, consigo que cuando el error entre la posición del ce
 
 # 5. Detección de rectas y curvas
 
-La idea era distinguir si el coche se encontraba en una recta o una curva, para poder diferenciar entre dos controladores PD dependiendo de la situación.
+En las últimas versiones, mi objetivo era poder distinguir entre una situación de conducción en línea recta y una en curva, para aplicar diferentes controladores proporcional-derivativos (PD) según el caso.
 
-He dividido la imagen en varias franjas horizontales, calculando el centroide de cada una de ellas. Después, he unido los puntos y he calculado la desviación entre ellos para saber si estaba en una curva o una recta. Sin embargo, este enfoque ha dado algunos problemas y obtenía mejores resultados al no diferenciar entre estos dos casos, por lo que he decidido descartarlo.
+Para lograr esto, He dividido la imagen en varias franjas horizontales, calculando el centroide de cada una de ellas. Posteriormente, he unido los puntos resultantes y he calculado la desviación entre ellos. Esta desviación me ha proporcionado información sobre si el coche se encontraba en una curva o en una línea recta.
+
+A pesar de mis esfuerzos, este enfoque ha presentado algunos problemas y no ha dado los resultados esperados. En lugar de mejorar el seguimiento de la línea, ha provocado cierta inconsistencia y dificultad en la detección del camino. Por lo tanto, tras realizar varias pruebas y análisis, he determinado que obtengo mejores resultados al no diferenciar entre los casos de línea recta y curva.
 
 # 6. Caso extra: El coche pierde la línea
 
