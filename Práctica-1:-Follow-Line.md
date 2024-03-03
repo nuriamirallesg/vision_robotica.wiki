@@ -17,7 +17,9 @@ Una vez tengo la línea, obtengo su centroide. Para ello, encuentro los contorno
 
 # 3. Detectar el centroide de una región de interés
 
-He optado por no utilizar el centroide de toda la línea, ya que se encuentra demasiado cerca del coche y, esto no le permite tomar decisiones con suficiente antelación. Sigo los pasos anteriores, pero me centro únicamente en una parte superior de la línea para obtener el centroide.
+He tomado la decisión de dejar de utilizar el centroide de toda la línea, dado que se encuentra demasiado cerca del coche, y esto, podría afectar negativamente a la capacidad del sistema para anticipar y reaccionar a los cambios en la trayectoria. En su lugar, me he centrado únicamente, en una sección superior de la línea para calcular el centroide.
+
+Con este ajuste, puedo obtener una estimación más precisa de la posición de la línea, lo que mejora la capacidad del robot para anticipar y mantener una trayectoria más estable durante el seguimiento del camino.
 
 ![centroid2](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/8049d9e3-5f8a-498e-9cfa-5faafe912508)
 
@@ -27,7 +29,7 @@ El movimiento del coche depende de la velocidad lineal (v) y la angular (w). La 
 
 ## 4.1 Velocidad lineal constante
 
-En las primeras versiones, he decidido usar una velocidad lineal constante y baja como punto de partida. Esta elección me ha permitido concentrarme en aprender a controlar la velocidad angular.
+En las primeras versiones, uso una velocidad lineal constante y baja como punto de partida. Esta elección me ha permitido concentrarme en aprender a controlar la velocidad angular.
 
 He obtenido buenos resultados. La elección de una velocidad baja permite que el coche tenga más tiempo para reaccionar ante cambios en la carretera, por lo que sigue la línea de forma robusta y estable. Sin embargo, con esta configuración, el robot ha tardado demasiado en completar el circuito.
 
