@@ -23,7 +23,7 @@ He optado por no utilizar el centroide de toda la línea, ya que se encuentra de
 
 # 4. Control del coche
 
-El movimiento del coche depende de la velocidad lineal (v) y la angular (w). La velocidad lineal representa la rapidez con la que el coche se desplaza en línea recta a lo largo de su trayectoria, mientras que la velocidad angular indica la rapidez con la que el coche gira o cambia de dirección. Es decir, la velocidad angular influirá en la dirección en la que el coche se desplaz y, la velocidad lineal determinará la rapidez con la que avanza en esa dirección. 
+El movimiento del coche depende de la velocidad lineal (v) y la angular (w). La velocidad lineal representa la rapidez con la que el coche se desplaza en línea recta a lo largo de su trayectoria, mientras que la velocidad angular indica la rapidez con la que el coche gira o cambia de dirección. Es decir, la velocidad angular influirá en la dirección en la que el coche se desplaza y, la velocidad lineal determinará la rapidez con la que avanza en esa dirección. 
 
 ## 4.1 Velocidad lineal constante
 
