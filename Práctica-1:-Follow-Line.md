@@ -45,11 +45,10 @@ Finalmente, obtengo la velocidad angular sumando las salidas de los controladore
 ## 4.3 Velocidad lineal final
 
 Para la velocidad lineal he optado por no usar un controlador PD. En su lugar, determino una velocidad máxima y una mínima entre las que se moverá el coche. Para ajustar la velocidad dentro de este rango, he usado la función 
-$frac{1}{|w| + 1}$, que depende de la velocidad angular.
+$\frac{1}{|w| + 1}$, que depende de la velocidad angular.
+
 Al hacer esto, consigo que cuando el error sea mínimo, el coche aumente su velocidad, y cuando el error aumente, la velocidad disminuya.
 
-
-
-
+![grafica](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/c06c766c-b858-4c49-857e-049f2eee95ee)
 
 
