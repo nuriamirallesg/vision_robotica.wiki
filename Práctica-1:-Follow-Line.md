@@ -36,9 +36,7 @@ El objetivo es mantener la posición x del centroide detectado, en la posición 
 
 Utilizo el controlador proporcional (P) para corregir este error, aplicando la fórmula: $p = -k_p*error$
 
-A continuación, configuro el controlador D para suavizar las oscilaciones bruscas del coche mediante la fórmula: $d = k_p * \frac{de}{dt}$
-
-Siendo $\frac{de}{dt}$ la diferencia entre el error del frame actual y el error del frame anterior.
+A continuación, configuro el controlador D para suavizar las oscilaciones bruscas del coche mediante la fórmula: $d = k_p * \frac{de}{dt}$, siendo $\frac{de}{dt}$ la diferencia entre el error del frame actual y el error del frame anterior.
 
 Finalmente, obtengo la velocidad angular sumando las salidas de los controladores P y D: $w = p + d$
 
