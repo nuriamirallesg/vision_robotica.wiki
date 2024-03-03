@@ -16,7 +16,7 @@ Una vez tengo la línea, obtengo su centroide. Para ello, encuentro los contorno
 
 He optado por no utilizar el centroide de toda la línea, ya que se encuentra demasiado cerca del coche y, esto no le permite tomar decisiones con suficiente antelación. Sigo los pasos anteriores, pero me centro únicamente en una parte superior de la línea para obtener el centroide.
 
-![Uploading centroid2.PNG…]()
+![centroid2](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/8049d9e3-5f8a-498e-9cfa-5faafe912508)
 
 # 4. Control del coche
 
@@ -33,7 +33,6 @@ El objetivo es mantener la posición x del centroide detectado, en la posición 
 
 Utilizo el controlador proporcional (P) para corregir este error, aplicando la fórmula:
 
-![ql_5f007169977ca963658ac9edd736e724_l3](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/b0f5d658-3ca3-4083-a302-4d460dd913c2)
 
 
 
