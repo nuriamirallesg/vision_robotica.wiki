@@ -77,7 +77,7 @@ Primero, con el controlador D establecido 0, he ajustado la constante $k_p$. He 
 
 # 8. Ejecución en GPU
 
-Mi ordenador no tiene tarjeta gráfica dedicada y, al ser un portátil no tiene mucha potencia de calculo. Dado que debe depender de la CPU para realizar las tareas gráficas, la tasa de fotogramas por segundo es notablemente baja. Esta baja tasa hace que el coche oscile demasiado, lo que dificulta considerablemente el desarrollo de la práctica. Para mejorar esta situación, he intentado ejecutar el programa en un ordenador con GPU sobre WSL2. El problema es que no funciona el passthrough de GPU con este contenedor, aunque he comprobado que con otros si funciona. Por lo que ha sido imposible utilizar este otro ordenador más potente y, finalmente, he usado el mío.
+Mi ordenador no tiene tarjeta gráfica dedicada y, al ser un portátil, no tiene mucha potencia de cálculo. Dado que debe depender de la CPU para realizar las tareas gráficas, la tasa de fotogramas por segundo es notablemente baja. Esta baja tasa, hace que el coche oscile demasiado, lo que dificulta considerablemente el desarrollo de la práctica. Para mejorar esta situación, he intentado ejecutar el programa en un ordenador con GPU sobre WSL2. El problema es que no funciona el passthrough de GPU con este contenedor, aunque he comprobado que con otros si funciona. Por lo que ha sido imposible utilizar este otro ordenador más potente y, finalmente, he usado el mío.
 
 # 9. Resultados
 
