@@ -36,7 +36,7 @@ He obtenido buenos resultados. La elección de una velocidad baja permite que el
 ## 4.2 Velocidad angular
 Para ajustar la velocidad angular, encargada de dirigir el volante, he implementado un controlador proporcional-derivativo (PD).
 
-El objetivo es mantener la posición x del centroide detectado, en la posición central x de la imagen. Para lograr esto, calculo el error como la diferencia entre estas dos posiciones.
+El objetivo es mantener la posición x del centroide detectado, en la posición central x de la imagen. Para lograr esto, calculo el error como la diferencia entre estas dos posiciones y lo normalizo, garantizando así que la medida del error sea independiente de la escala y comparable en diferentes situaciones.
 
 Utilizo el controlador proporcional (P) para corregir este error (e), aplicando la fórmula: $p = -k_p*e$
 
