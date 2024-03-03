@@ -47,9 +47,11 @@ Finalmente, obtengo la velocidad angular sumando las salidas de los controladore
 Para la velocidad lineal he decidido no usar un controlador PD. En su lugar, he optado por establecer una velocidad máxima y mínima entre las cuales se moverá el coche . Para ajustar la velocidad dentro de este rango, he usado la función 
 $\frac{1}{|w|*c + 1}$, que depende de la velocidad angular.
 
-Al hacerlo de esta manera, consigo que cuando el error entre la posición del centroide detectado y la posición central deseada sea mínimo, el coche aumente su velocidad. Por otro lado, cuando el error aumenta, la velocidad del coche disminuye. Este enfoque permite una adaptación dinámica de la velocidad del coche en función de la precisión del seguimiento de la línea
-
 ![grafica](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/c06c766c-b858-4c49-857e-049f2eee95ee)
+
+Al hacerlo de esta manera, consigo que cuando el error entre la posición del centroide detectado y la posición central deseada sea mínimo, el coche aumente su velocidad. Por otro lado, cuando el error aumenta, la velocidad del coche disminuye. Este enfoque permite una adaptación dinámica de la velocidad del coche en función de la precisión del seguimiento de la línea.
+
+
 
 # 5. Detección de rectas y curvas
 
