@@ -1,0 +1,39 @@
+# 1. Introducción
+
+Esta práctica consiste en programar un robot capaz de seguir la línea roja utilizando visión artificial, con el objetivo de completar el circuito sin desviarse y en el menor tiempo posible.
+
+# 2. Detectar el centroide
+
+El primer paso es que el robot detecte la línea roja. Para conseguirlo, he realizado un preprocesamiento de la imagen. Primero, he convertido la imagen de BGR a HSV, esto me permite hacer una segmentación más precisa en cuanto al color.  Después, especifico el rango de color rojo que más se ajusta, para obtener una máscara binaria de la línea. A continuación, aplico las operaciones morfológicas de erosión y dilatación para eliminar el ruido y conectar regiones. En la siguiente imagen, se puede ver cómo queda segmentada la línea:
+
+![mascara](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/8e7a8aa6-6c7b-4a09-99dc-730f0e14a6e5)
+
+Una vez tengo la línea, obtengo su centroide. Para ello, encuentro los contornos de la imagen procesada y me quedo con el más grande, que asumo que es la línea roja. Por último, calculo el centroide del contorno, este me permitirá determinar la posición de la línea en la imagen.
+
+![centroid1](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/ce30141a-2878-4b02-af5c-e5ca6301ff86)
+
+# 3. Detectar el centroide de una región de interés
+
+He optado por no utilizar el centroide de toda la línea, ya que se encuentra demasiado cerca del coche y, esto no le permite tomar decisiones con suficiente antelación. Sigo los pasos anteriores, pero me centro únicamente en una parte superior de la línea para obtener el centroide.
+
+![Uploading centroid2.PNG…]()
+
+# 4. Control del coche
+
+El movimiento del coche depende de la velocidad lineal (v) y la angular (w).
+
+## 4.1 Velocidad lineal constante
+
+En las primeras versiones he usado una velocidad lineal constante y baja para aprender a controlar la velocidad angular.
+
+## 4.2 Velocidad angular
+Para ajustar la velocidad angular, encargada de dirigir el volante, he implementado un controlador proporcional-derivativo (PD).
+
+El objetivo es mantener la posición x del centroide detectado, en la posición central x de la imagen. Para lograr esto, calculo el error como la diferencia entre estas dos posiciones.
+
+Utilizo el controlador proporcional (P) para corregir este error, aplicando la fórmula:
+
+![ql_5f007169977ca963658ac9edd736e724_l3](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/b0f5d658-3ca3-4083-a302-4d460dd913c2)
+
+
+
