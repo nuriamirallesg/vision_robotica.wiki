@@ -51,4 +51,17 @@ Al hacer esto, consigo que cuando el error sea mínimo, el coche aumente su velo
 
 ![grafica](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/c06c766c-b858-4c49-857e-049f2eee95ee)
 
+# 5. Detección de rectas y curvas
+
+La idea era distinguir si el coche se encontraba en una recta o una curva, para poder diferenciar entre dos controladores PD dependiendo de la situación.
+
+He dividido la imagen en varias franjas horizontales, calculando el centroide de cada una de ellas. Después, he unido los puntos y he calculado la desviación entre ellos para saber si estaba en una curva o una recta. Sin embargo, este enfoque ha dado algunos problemas y obtenía mejores resultados al no diferenciar entre estos dos casos, por lo que he decidido descartarlo.
+
+# 6. Caso extra: El coche pierde la línea
+
+He añadido el caso de que el robot pierda la línea en un frame. Para resolverlo, guardo siempre la última posición del centroide, por lo que, si el robot no lo detecta, se dirigirá a la posición del último centroide obtenido.
+ 
+
+
+
 
