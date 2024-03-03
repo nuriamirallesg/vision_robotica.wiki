@@ -73,7 +73,7 @@ Esta funcionalidad mejora la robustez y la fiabilidad del sistema de seguimiento
 
 Una de las partes críticas de esta implementación implica el ajuste óptimo de los parámetros $k_p$ y $k_d$. Este proceso ha sido una de las facetas más desafiantes de la práctica. Para resolverlo, he seguido esta [guía](https://pidexplained.com/how-to-tune-a-pid-controller/) (sin tener en cuenta el controlador I), realizando numerosas iteraciones en el proceso. 
 
-Primero, con el controlador D establecido 0, he ajustado la constante $k_p$. He empezado con un valor reducido hasta que el coche ha empezado a oscilar un poco en la primera recta. Una vez obtenido este valor, lo he dividido entre 2,  utilizando este nuevo valor como parámetro inicial para el controlador P. Partiendo de un valor mínimo, lo he ido incrementando de manera gradual, evitando pasarme, hasta conseguir disminuir las oscilaciones.
+Primero, con el controlador D establecido 0, he ajustado la constante $k_p$. He empezado con un valor reducido hasta que el coche ha empezado a oscilar un poco en la primera recta. Una vez obtenido este valor, lo he dividido entre 2, utilizando este nuevo valor como parámetro inicial para el controlador P. Después he ajustado la constante $k_d$, del controlador D. Partiendo de un valor mínimo, lo he ido incrementando de manera gradual, evitando pasarme, hasta conseguir disminuir las oscilaciones.
 
 # 8. Ejecución en GPU
 
