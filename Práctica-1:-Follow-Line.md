@@ -36,7 +36,7 @@ Para ajustar la velocidad angular, encargada de dirigir el volante, he implement
 
 El objetivo es mantener la posición x del centroide detectado, en la posición central x de la imagen. Para lograr esto, calculo el error como la diferencia entre estas dos posiciones.
 
-Utilizo el controlador proporcional (P) para corregir este error, aplicando la fórmula: $p = -k_p*error$
+Utilizo el controlador proporcional (P) para corregir este error (e), aplicando la fórmula: $p = -k_p*e$
 
 A continuación, configuro el controlador D para suavizar las oscilaciones bruscas del coche mediante la fórmula: $d = k_p * \frac{de}{dt}$, siendo $\frac{de}{dt}$ la diferencia entre el error del frame actual y el error del frame anterior.
 
