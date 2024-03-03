@@ -1,3 +1,6 @@
+
+![formula1_2](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/e582f489-065c-4657-85d5-86690de94079)
+
 # 1. Introducción
 
 Esta práctica consiste en programar un robot capaz de seguir la línea roja utilizando visión artificial, con el objetivo de completar el circuito sin desviarse y en el menor tiempo posible.
