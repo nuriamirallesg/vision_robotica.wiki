@@ -87,7 +87,7 @@ El código está ejecutado en mi ordenador, sin aceleración hardware.
 
 [Vídeo 1](https://www.youtube.com/watch?v=izH0iUUJk08)
 
-Finalmente, he conseguido aumentar la velocidad máxima en 7 unidades más que en la versión inicial. El coche consigue completar el circuito con pocas oscilaciones. A pesar de usar un equipo más potente en esta vesión, la tasa de fotogramas sigue sin ser estable.
+Finalmente, he conseguido aumentar la velocidad máxima en 7 unidades más que en la versión inicial, reduciendo el tiempo. El coche consigue completar el circuito con pocas oscilaciones. A pesar de usar un equipo más potente en esta vesión, la tasa de fotogramas sigue sin ser estable.
 
 El código está ejecutado en otro ordenador más potente, sin aceleración hardware.
 
