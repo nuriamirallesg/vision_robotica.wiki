@@ -34,7 +34,7 @@ Para ajustar la velocidad angular, encargada de dirigir el volante, he implement
 
 El objetivo es mantener la posición x del centroide detectado, en la posición central x de la imagen. Para lograr esto, calculo el error como la diferencia entre estas dos posiciones.
 
-Utilizo el controlador proporcional (P) para corregir este error, aplicando la fórmula:
+Utilizo el controlador proporcional (P) para corregir este error, aplicando la fórmula: $p = -k_p*error$
 
 
 
