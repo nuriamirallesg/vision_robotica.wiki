@@ -27,7 +27,9 @@ El movimiento del coche depende de la velocidad lineal (v) y la angular (w).
 
 ## 4.1 Velocidad lineal constante
 
-En las primeras versiones he usado una velocidad lineal constante y baja para aprender a controlar la velocidad angular.
+En las primeras versiones, he decidido usar una velocidad lineal constante y baja como punto de partida. Esta elección me ha permitido concentrarme en aprender a controlar la velocidad angular.
+
+He obtenido buenos resultados. La elección de una velocidad baja permite que el coche tenga más tiempo para reaccionar ante cambios en la carretera, por lo que sigue la línea de forma robusta y estable. Sin embargo, con esta configuración, el robot ha tardado demasiado en completar el circuito.
 
 ## 4.2 Velocidad angular
 Para ajustar la velocidad angular, encargada de dirigir el volante, he implementado un controlador proporcional-derivativo (PD).
