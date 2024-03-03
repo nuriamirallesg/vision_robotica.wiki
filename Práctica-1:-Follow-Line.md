@@ -71,12 +71,14 @@ Esta funcionalidad mejora la robustez y la fiabilidad del sistema de seguimiento
 
 # 7. Optimización de los parámetros $k_p$ y $k_d$
 
-Una de las partes críticas de esta implementación implica el ajuste óptimo de los parámetros $k_p$ y $k_d$. Este proceso ha sido una de las facetas más desafiantes de la práctica. Para resolverlo, he seguido esta [guía](https://pidexplained.com/how-to-tune-a-pid-controller/) (sin tener en cuenta el controlador I), realizando numerosas iteraciones en el proceso. Primero, con el controlador D establecido 0, he ajustado la constante $k_p$. He empezado con un valor reducido hasta que el coche ha empezado a oscilar un poco en la primera recta. Una vez obtenido este valor, lo he dividido entre 2,  utilizando este nuevo valor como parámetro inicial para el controlador P. Partiendo de un valor mínimo, lo he ido incrementando de manera gradual, evitando pasarme, hasta conseguir disminuir las oscilaciones.
+Una de las partes críticas de esta implementación implica el ajuste óptimo de los parámetros $k_p$ y $k_d$. Este proceso ha sido una de las facetas más desafiantes de la práctica. Para resolverlo, he seguido esta [guía](https://pidexplained.com/how-to-tune-a-pid-controller/) (sin tener en cuenta el controlador I), realizando numerosas iteraciones en el proceso. 
 
-# 8. 
-wsl2 he intentado que ese contenedor funcione con la GPU pero con cualquier otro contenedor si funciona
- 
+Primero, con el controlador D establecido 0, he ajustado la constante $k_p$. He empezado con un valor reducido hasta que el coche ha empezado a oscilar un poco en la primera recta. Una vez obtenido este valor, lo he dividido entre 2,  utilizando este nuevo valor como parámetro inicial para el controlador P. Partiendo de un valor mínimo, lo he ido incrementando de manera gradual, evitando pasarme, hasta conseguir disminuir las oscilaciones.
 
+# 8. Ejecución en GPU
 
+Mi ordenador no tiene tarjeta gráfica dedicada y, al ser un portátil no tiene mucha potencia de calculo. Dado que debe depender de la CPU para realizar las tareas gráficas, la tasa de fotogramas por segundo es notablemente baja. Esta baja tasa hace que el coche oscile demasiado, lo que dificulta considerablemente el desarrollo de la práctica. Para mejorar esta situación, he intentado ejecutar el programa en un ordenador con GPU sobre WSL2. El problema es que no funciona el passthrough de GPU con este contenedor, aunque he comprobado que con otros si funciona. Por lo que ha sido imposible utilizar este otro ordenador más potente y, finalmente, he usado el mío.
+
+# 9. Resultados
 
 
