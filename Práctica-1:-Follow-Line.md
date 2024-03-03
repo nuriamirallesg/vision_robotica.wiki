@@ -36,11 +36,18 @@ El objetivo es mantener la posición x del centroide detectado, en la posición 
 
 Utilizo el controlador proporcional (P) para corregir este error, aplicando la fórmula: $p = -k_p*error$
 
-A continuación, configuro el controlador D para suavizar las oscilaciones bruscas del coche mediante la fórmula: $d = k_p * de/dt$
+A continuación, configuro el controlador D para suavizar las oscilaciones bruscas del coche mediante la fórmula: $d = k_p * \frac{de}{dt}$
 
-Siendo de/dt la diferencia entre el error del frame actual y el error del frame anterior.
+Siendo $\frac{de}{dt}$ la diferencia entre el error del frame actual y el error del frame anterior.
 
 Finalmente, obtengo la velocidad angular sumando las salidas de los controladores P y D: $w = p + d$
+
+## 4.3 Velocidad lineal final
+
+Para la velocidad lineal he optado por no usar un controlador PD. En su lugar, determino una velocidad máxima y una mínima entre las que se moverá el coche. Para ajustar la velocidad dentro de este rango, he usado la función 
+$frac{1}{|w| + 1}$, que depende de la velocidad angular.
+Al hacer esto, consigo que cuando el error sea mínimo, el coche aumente su velocidad, y cuando el error aumente, la velocidad disminuya.
+
 
 
 
