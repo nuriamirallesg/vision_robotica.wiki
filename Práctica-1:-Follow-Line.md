@@ -53,8 +53,6 @@ $\frac{1}{|w|*c + 1}$, que depende de la velocidad angular.
 
 Al hacerlo de esta manera, consigo que cuando el error entre la posición del centroide detectado y la posición central deseada sea mínimo, el coche aumente su velocidad. Por otro lado, cuando el error aumenta, la velocidad del coche disminuye. Este enfoque permite una adaptación dinámica de la velocidad del coche en función de la precisión del seguimiento de la línea.
 
-
-
 # 5. Detección de rectas y curvas
 
 En las últimas versiones, mi objetivo era poder distinguir entre una situación de conducción en línea recta y una en curva, para aplicar diferentes controladores proporcional-derivativos (PD) según el caso.
@@ -71,7 +69,12 @@ La solución consiste en almacenar siempre la última posición del centroide de
 
 Esta funcionalidad mejora la robustez y la fiabilidad del sistema de seguimiento de la línea, asegurando que el robot pueda recuperarse rápidamente de situaciones imprevistas.
 
-# 7. Optimización de $k_p$ y k_d
+# 7. Optimización de los parámetros $k_p$ y $k_d$
+
+Una de las partes críticas de esta implementación implica el ajuste óptimo de los parámetros kpkp​ y kdkd​. Este proceso ha sido una de las facetas más desafiantes de la práctica. Para resolverlo, he seguido esta [guía](https://pidexplained.com/how-to-tune-a-pid-controller/), realizando numerosas iteraciones en el proceso.
+
+# 8. 
+wsl2 he intentado que ese contenedor funcione con la GPU pero con cualquier otro contenedor si funciona
  
 
 
