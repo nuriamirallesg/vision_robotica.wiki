@@ -44,7 +44,7 @@ Finalmente, obtengo la velocidad angular sumando las salidas de los controladore
 
 ## 4.3 Velocidad lineal final
 
-Para la velocidad lineal he optado por no usar un controlador PD. En su lugar, he optado por establecer una velocidad máxima y mínima entre las cuales se moverá el coche . Para ajustar la velocidad dentro de este rango, he usado la función 
+Para la velocidad lineal he decidido no usar un controlador PD. En su lugar, he optado por establecer una velocidad máxima y mínima entre las cuales se moverá el coche . Para ajustar la velocidad dentro de este rango, he usado la función 
 $\frac{1}{|w|*c + 1}$, que depende de la velocidad angular.
 
 Al hacerlo de esta manera, consigo que cuando el error entre la posición del centroide detectado y la posición central deseada sea mínimo, el coche aumente su velocidad. Por otro lado, cuando el error aumenta, la velocidad del coche disminuye. Este enfoque permite una adaptación dinámica de la velocidad del coche en función de la precisión del seguimiento de la línea
@@ -61,7 +61,13 @@ A pesar de mis esfuerzos, este enfoque ha presentado algunos problemas y no ha d
 
 # 6. Caso extra: El coche pierde la línea
 
-He añadido el caso de que el robot pierda la línea en un frame. Para resolverlo, guardo siempre la última posición del centroide, por lo que, si el robot no lo detecta, se dirigirá a la posición del último centroide obtenido.
+He incorporado un nuevo caso al algoritmo de seguimiento de la línea: la posibilidad de que el robot pierda la línea en un fotograma. Ante esta situación, he implementado una estrategia para resolver el problema de manera eficiente.
+
+La solución consiste en almacenar siempre la última posición del centroide detectado. De esta manera, si en algún momento el robot no consigue detectar la línea en un frame específico, puede recurrir a esta información y dirigirse hacia la posición del último centroide obtenido. Esta técnica proporciona una medida de seguridad adicional, permitiendo al robot mantener su trayectoria.
+
+Esta funcionalidad mejora la robustez y la fiabilidad del sistema de seguimiento de la línea, asegurando que el robot pueda recuperarse rápidamente de situaciones imprevistas
+
+
  
 
 
