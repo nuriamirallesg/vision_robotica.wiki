@@ -65,7 +65,7 @@ He incorporado un nuevo caso al algoritmo de seguimiento de la línea: la posibi
 
 La solución consiste en almacenar siempre la última posición del centroide detectado. De esta manera, si en algún momento el robot no consigue detectar la línea en un frame específico, puede recurrir a esta información y dirigirse hacia la posición del último centroide obtenido. Esta técnica proporciona una medida de seguridad adicional, permitiendo al robot mantener su trayectoria.
 
-Esta funcionalidad mejora la robustez y la fiabilidad del sistema de seguimiento de la línea, asegurando que el robot pueda recuperarse rápidamente de situaciones imprevistas
+Esta funcionalidad mejora la robustez y la fiabilidad del sistema de seguimiento de la línea, asegurando que el robot pueda recuperarse rápidamente de situaciones imprevistas.
 
 
  
