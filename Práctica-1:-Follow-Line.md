@@ -71,7 +71,7 @@ La solución consiste en almacenar siempre la última posición del centroide de
 
 Esta funcionalidad mejora la robustez y la fiabilidad del sistema de seguimiento de la línea, asegurando que el robot pueda recuperarse rápidamente de situaciones imprevistas.
 
-
+# 7. Optimización de $k_p$ y k_d
  
 
 
