@@ -18,7 +18,7 @@ Una vez que las imágenes están cargadas, el primer paso es detectar los puntos
 
 ## 2.1. Reducción de puntos de interés
 
-Para mejorar el coste computacional del algoritmo, he decido reducir el número de puntos de interés de la imagen derecha a emparejar, tomando solo uno de cada tres puntos encontrados. De esta forma, consigo una mayor velocidad de procesamiento y una clara de representación de la escena.
+Para mejorar el coste computacional del algoritmo, he decido reducir el número de puntos de interés de la imagen derecha a emparejar, tomando solo uno de cada tres puntos encontrados. De esta forma, consigo una mayor velocidad de procesamiento y una clara representación de la escena.
 
 # 3. Búsqueda del punto homólogo
 
@@ -46,7 +46,7 @@ En la siguiente imagen se puede observar la línea epipolar calculada en la imag
 
 El último paso es buscar el punto homólogo. Probablemente el punto homólogo no se encuentra exactamente en la línea epipolar debido a la calibración de la cámara, por lo que he decidido buscarlo en la franja epipolar. Para lograr esto, he agregado un margen superior e inferior a la línea epipolar. 
 
-Luego, he recortado la imagen desde la posición de la coordenada y mínima de la franja epipolar hasta la y máxima. En la siguiente imagen se puede ver un ejemplo de una linea epipolar en diagonal:
+Luego, he recortado la imagen desde la posición de la coordenada y mínima de la franja epipolar hasta la y máxima. En la siguiente imagen se puede ver un ejemplo de una franja epipolar en diagonal:
 
 ![r1](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/84733105-0087-480d-9e23-1b4eb7b3414d)
 
