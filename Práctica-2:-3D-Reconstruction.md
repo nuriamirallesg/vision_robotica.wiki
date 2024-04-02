@@ -46,15 +46,13 @@ En la siguiente imagen se puede observar la línea epipolar calculada en la imag
 
 El último paso es buscar el punto homólogo. Probablemente el punto homólogo no se encuentra exactamente en la línea epipolar debido a la calibración de la cámara, por lo que he decidido buscarlo en la franja epipolar. Para lograr esto, he agregado un margen superior e inferior a la línea epipolar. 
 
-Luego, he recortado la imagen desde la posición de la coordenada y mínima de la línea epipolar hasta la y máxima. En la siguiente imagen se puede ver un ejemplo de una linea epipolar en diagonal:
+Luego, he recortado la imagen desde la posición de la coordenada y mínima de la franja epipolar hasta la y máxima. En la siguiente imagen se puede ver un ejemplo de una linea epipolar en diagonal:
 
+![r1](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/84733105-0087-480d-9e23-1b4eb7b3414d)
 
+Después, he aplicado una máscara para que no busque en toda la imagen recortada, sino que solo mire en la franja. 
 
-
-
-Después, he aplicado una máscara para que no busque en toda la imagen recortada, sino que solo mire en la franja epipolar. 
-
-
+![r2](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/f0000bc7-cd5d-4c5b-99ed-2a464d5ccdde)
 
 Finalmente, para realizar el matching, he usado la función matchTemplate() de la librería OpenCV. Aplicando estos pasos he consiguido optimizar el código consiguiendo un aumento de la velocidad.
 
