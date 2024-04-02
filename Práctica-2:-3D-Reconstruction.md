@@ -27,6 +27,7 @@ El siguiente paso consiste en encontrar para cada punto de interés de la imagen
 ## 3.1. Rayo de retroproyección
 
 El rayo de retroproyección es una recta que conecta el centro óptico de la cámara con un punto 3D de la escena, pasando a través de un píxel. 
+
 Para obtenerlo, primero he convertido el píxel (punto de interés) a coordenadas del sistema de referencia de la cámara. Después, he calculado el vector director de la recta que pasa por el centro óptico de la cámara de la derecha y este punto 2D. Esto me proporciona dos puntos 3D que se encuentran en el rayo de retroproyección.
 
 ## 3.2. Línea epipolar
