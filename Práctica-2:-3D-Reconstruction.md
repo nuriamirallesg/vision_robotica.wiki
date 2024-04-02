@@ -38,7 +38,7 @@ Una vez que obtenidos los puntos 3D del rayo, los he proyectado en la cámara de
 
 ![3_linea_epipolar](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/bcf2d90f-6490-48ba-964e-1b7277b89f85)
 
-En la siguiente imagen se puede observar la línea epipolar calculada en la imagen derecha, a partir de un punto de interés:
+En la siguiente imagen se puede observar la línea epipolar calculada en la imagen derecha a partir de un punto de interés:
 
 ![3_linea_epipolar](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/0e6d7ebc-bb0b-4e08-b108-5abdf3bc39cd)
 
