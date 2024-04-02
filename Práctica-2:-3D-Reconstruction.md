@@ -72,5 +72,7 @@ Para terminar, he pintado los puntos 3D en la escena añadiendo su color.
 
 Como se puede observar tanto en las imágenes anteriores como en el siguiente video, he logrado obtener puntos 3D con diversas profundidades. Además, gracias a las optimizaciones implementadas, el algoritmo se ejecuta en aproximadamente 20 segundos.
 
+[Vídeo](https://youtu.be/2d8vCzEsJag)
+
 
 
