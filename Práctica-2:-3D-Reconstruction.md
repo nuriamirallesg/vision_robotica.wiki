@@ -58,6 +58,8 @@ Después, calculando la intersección entre los dos rayos de retroproyección (e
 
 Sin embargo, puede que las dos rectas no se crucen en un punto en concreto, por lo que he calculado la distancia mínima entre las dos rectas ([procedimiento](https://math.stackexchange.com/questions/1414285/shortest-distance-between-vecv-1-and-vecv-2-with-d-frac-vecv-1)) y, el punto medio es mi proyección 3D.
 
+![triangulacion](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/b2e67795-6f1e-4620-9a15-dd50f4cabe10)
+
 # 5. Representación 3D
 
 Para terminar, he pintado los puntos 3D en la escena añadiendo su color.
