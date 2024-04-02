@@ -62,7 +62,7 @@ Sin embargo, puede que las dos rectas no se crucen en un punto en concreto, por 
 
 # 5. Representación 3D
 
-Para terminar, he pintado los puntos 3D en la escena añadiendo su color.
+Para terminar he pintado los puntos 3D en la escena añadiendo su color.
 
 ![resul1](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/2cb6ce51-eaee-4ba8-836c-bde9b094b5a1)
 
