@@ -44,15 +44,11 @@ En la siguiente imagen se puede observar la línea epipolar calculada en la imag
 
 ## 3.3. Matching
 
-El último paso es buscar el punto homólogo. Primero, he recortado la imagen desde la posición de la coordenada y mínima de la línea epipolar hasta la y máxima. De esta forma si la línea epipolar es horizontal, obtengo una recta y, si por ejemplo está en diagonal, obtengo una franja.
+El último paso es buscar el punto homólogo. Primero, he recortado la imagen desde la posición de la coordenada y mínima de la línea epipolar hasta la y máxima. 
 
 Probablemente el punto homólogo no se encuentra exactamente en la línea epipolar debido a la calibración de la cámara, por lo que he decidido buscarlo en la franja epipolar. Para lograr esto, he agregado un margen superior e inferior a la línea epipolar.
 
-Después, he aplicado una máscara para que no busque en toda la imagen recortada, sino que solo mire en la franja epipolar.
-
-Preguntaaaaaaaaar MEJORAAAAAAA	
-
-Finalmente, para realizar el matching, he usado la función matchTemplate() de la librería OpenCV.
+Después, he aplicado una máscara para que no busque en toda la imagen recortada, sino que solo mire en la franja epipolar. Finalmente, para realizar el matching, he usado la función matchTemplate() de la librería OpenCV. Aplicando estos pasos he consiguido optimizar el código consiguiendo un aumento de la velocidad.
 
 # 4. Triangulación
 
