@@ -55,7 +55,7 @@ Una vez que la cámara encuentra el tablero de ajedrez, comienza la calibración
 
 FOTO -> CALIBRATION con los corners detectados
 
-Para obtener la mejor calibración posible, se van guardando el resultado que obtiene un error más pequeño. Se logran muy buenos resultados en este proceso, obteniendo un error de `0.1`. Para finalizar la calibración, simplemente se deja de apuntar al tablero.
+Para obtener la mejor calibración posible, se va guardando el resultado que obtiene un error más pequeño. Se logran muy buenos resultados en este proceso, obteniendo un error de `0.1`. Para finalizar la calibración, simplemente se deja de apuntar al tablero.
 
 FOTO -> RMS bajo
 
@@ -63,7 +63,7 @@ Una vez la cámara está calibrada, ya está preparada para la detección de la 
 
 FOTO -> DETECTING sin baliza
 
-Cuando consigue detectar la baliza, sobre ella se pinta el sistema de referencia, el identificador y el perímetro de la baliza. Paralelamente se muetra la representación 3D de la posción de la cámara relativa a la valiza en en ese instante.
+Cuando consigue detectar la baliza, sobre ella se pintan el sistema de referencia, el identificador y el perímetro de la baliza. Paralelamente se muetra la representación 3D de la posción de la cámara relativa a la valiza en en ese instante.
 
 FOTO -> baliza detectada con el SR y el visor con la posicion de la camara
 
