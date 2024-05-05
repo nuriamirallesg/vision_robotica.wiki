@@ -10,11 +10,11 @@ Para lograr este objetivo, he seguido los siguientes pasos:
 
 # 2. Calibración de la cámara
 
-El primer paso del algoritmo es la calibración de la cámara. Para ello, he utilizado una plantilla de un tablero de ajedrez de 10x7 proporcionada por OpenCV:
+El primer paso del algoritmo es la calibración de la cámara. Para ello, he utilizado una plantilla de un tablero de ajedrez de 10x7 con escaques de 25mm proporcionada por OpenCV:
 
 FOTOOOO -> TABLERO
 
-Además, he seguido el tutorial de OpenCV ([tutorial](https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html)) para calibrar la cámara, que incluye los siguientes pasos:
+Además, he seguido el ([tutorial de OpenCV](https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html)) para calibrar la cámara, que incluye los siguientes pasos:
 
 - Detectar las esquinas del tablero con la función `cv2.findChessboardCorners()`.
 - Dibujar las esquinas del tablero detectadas usando `cv2.drawChessboardCorners()`.
