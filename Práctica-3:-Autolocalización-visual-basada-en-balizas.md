@@ -1,11 +1,12 @@
 # 1. Introducción
 
-El objetivo de esta práctica es desarrollar un algoritmo de autolocalización visual 3D basado en balizas. Se busca determinar la posición y orientación relativa  de una cámara con respecto a una baliza en tiempo real. Este algoritmo se basa en la técnica de Perspective-n-Points (PnP), implementada utilizando la librería OpenCV. Se utilizará una baliza de ArUcO como referencia y una webcam.
+El objetivo de esta práctica es desarrollar un algoritmo de autolocalización visual 3D basado en balizas. Se busca determinar la posición y orientación relativa  de una cámara con respecto a una baliza en tiempo real. Este algoritmo se basa en la técnica de Perspective-n-Point (PnP), implementada utilizando la librería OpenCV. Se utilizará una baliza de ArUcO como referencia y una webcam.
 
 Para lograr este objetivo, he seguido los siguientes pasos:
 1. Calibración de la cámara
-2. Detección de la baliza
-
+2. Detección de la baliza 
+3. Localización de la cámara respecto de la baliza
+4. Representación 3D
 
 # 2. Calibración de la cámara
 
@@ -19,7 +20,26 @@ Además, he seguido el tutorial de OpenCV (enlace) para calibrar la cámara, que
 - Dibujar las esquinas del tablero detectadas usando `cv2.drawChessboardCorners()`.
 - Obtener la matriz de calibración mediante `cv2.calibrateCamera()`, que proporciona los parámetros intrínsecos de la cámara, así como los vectores de rotación y traslación.
 
-## 2.1. Procedimiento
+# 3. Detección de la baliza
+
+Con la cámara calibrada, el siguiente paso es detectar la baliza de ArUcO usando las funciones proporcionadas por OpenCV. Primero he inicializado el detector de balizas ArUcO con `cv2.aruco.ArucoDetector()`. Luego he detactado la baliza usando `detectMarkers()`, que devuelve el identificador de la baliza y la poscición de las esquinas. Finalmente, con `drawDetectedMarkers()` he dibujado el perímetro de la baliza.
+
+FOTO -> baliza utilizada
+
+# 4. Localización de la cámara respecto de la baliza
+
+El siguiente paso en encontrar la posición relativa de la cámara respecto de la baliza usando la técnica Perspective-n-Point. Para esto, he empleado la función de OpenCV `cv2.solvePnP()`. Esta función calcula la posición y orientación de la cámara en relación con la baliza, utilizando los puntos 3D conocidos de la baliza y sus correspondientes proyecciones 2D en la imagen.
+
+Una vez que he determinado la posición de la cámara mediante los vectores de traslación y rotación proporcionados por cv2.solvePnP(), dibujo los ejes del sistema de referencia sobre la baliza utilizando la función cv2.drawFrameAxes(). Estos ejes tienen como origen el centro de la baliza, considerado como (0,0,0).
+
+FOTO -> ejes sobre la baliza, identidicadros y perimetro
+
+# 5. Representación 3D
+
+Para terminar, 
+
+
+# 6. Funcionamiento del sistema
 
 Cuando se activa la cámara, lo primero que hace es buscar las esquinas del tablero de ajedrez. La detección de la baliza no puede comenzar hasta que la cámara esté calibrada. Si la cámara no detecta el tablero, se muestra en pantalla que necesita ser calibrada:
 
@@ -29,14 +49,13 @@ Una vez que la cámara encuentra el tablero de ajedrez, comienza la calibración
 
 FOTO -> CALIBRATION con los corners detectados
 
-Para obtener la mejor calibración posible, se van guardando los resultados de la calibración que obtiene un error más pequeño. Se logran muy buenos resultados en la calibración, obteniendo un error de 0.1. Para finalizar la calibración, simplemente se deja de apuntar al tablero.
+Para obtener la mejor calibración posible, se van guardando los resultados de la calibración que obtiene un error más pequeño. Se logran muy buenos resultados en la calibración, obteniendo un error de `0.1`. Para finalizar la calibración, simplemente se deja de apuntar al tablero.
 
 FOTO -> RMS bajo
 
-# 3. Detección de la baliza
+Una vez la cámara está calibrada, ya está preparada para la detección de la baliza. En pantalla aperece que la cámara esta detectando, buscando la baliza:
 
-Con la cámara calibrada, el siguiente paso es detectar la baliza de ArUcO
-
+FOTO -> DETECTING sin baliza
 
 
 
