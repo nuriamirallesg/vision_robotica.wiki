@@ -14,7 +14,8 @@ El primer paso del algoritmo es la calibración de la cámara. Para ello, he uti
 
 FOTOOOO -> TABLERO
 
-Además, he seguido el tutorial de OpenCV (enlace) para calibrar la cámara, que incluye los siguientes pasos:
+Además, he seguido el tutorial de OpenCV ([tutorial](https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html)
+) para calibrar la cámara, que incluye los siguientes pasos:
 
 - Detectar las esquinas del tablero con la función `cv2.findChessboardCorners()`.
 - Dibujar las esquinas del tablero detectadas usando `cv2.drawChessboardCorners()`.
@@ -66,4 +67,15 @@ FOTO -> DETECTING sin baliza
 Cuando consigue detectar la baliza, sobre ella se pintan el sistema de referencia, el identificador y el perímetro de la baliza. Paralelamente se muetra la representación 3D de la posción de la cámara relativa a la valiza en en ese instante.
 
 FOTO -> baliza detectada con el SR y el visor con la posicion de la camara
+
+# 7. Resultados
+
+A continuación, se puede acceder al enlace con el vídeo del resultado:
+
+
+
+
+
+
+
 
