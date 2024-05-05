@@ -24,7 +24,8 @@ Además, he seguido el [tutorial de OpenCV](https://docs.opencv.org/4.x/dc/dbb/t
 
 Con la cámara calibrada, el siguiente paso es detectar la baliza de ArUcO usando las funciones proporcionadas por OpenCV. Primero he inicializado el detector de balizas ArUcO con `cv2.aruco.ArucoDetector()`. Luego he detactado la baliza usando `detectMarkers()`, que devuelve el identificador de la baliza y la poscición de las esquinas. Finalmente, con `drawDetectedMarkers()` he dibujado el perímetro de la baliza.
 
-FOTO -> baliza utilizada
+![ARUCO_MIP_36h12_ID231](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/6b3d67c1-84e4-4f8c-a02a-1ea92797383b)
+
 
 # 4. Localización de la cámara respecto de la baliza
 
@@ -50,23 +51,25 @@ También, he trazado una estela que visualiza la trayectoria de la posición de 
 
 Este sistema funciona en tiempo real mediante el uso de una webcam. Cuando se activa la cámara, lo primero que hace es buscar las esquinas del tablero de ajedrez. La detección de la baliza no puede comenzar hasta que la cámara esté calibrada. Si la cámara no detecta el tablero, se muestra en pantalla que necesita ser calibrada:
 
-FOTO -> NEED CALIBRATION
- 
+![WhatsApp Image 2024-05-05 at 19 14 03](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/493bb956-b8c4-4feb-bc05-c7e4eb6e6627)
+
 Una vez que la cámara encuentra el tablero de ajedrez, comienza la calibración. El código está configurado para que la cámara necesite al menos 10 fotogramas para considerarse calibrada. Durante este proceso, se muestra en pantalla que se está calibrando, junto con el error RMS que se está obteniendo.
 
-FOTO -> CALIBRATION con los corners detectados
+![WhatsApp Image 2024-05-05 at 19 14 48(1)](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/7d6056d6-8c70-4daa-9f9c-c014e8b94a1d)
 
-Para obtener la mejor calibración posible, se va guardando el resultado que obtiene un error más pequeño. Se logran muy buenos resultados en este proceso, obteniendo un error de `0.1`. Para finalizar la calibración, simplemente se deja de apuntar al tablero.
+Para obtener la mejor calibración posible, se va guardando el resultado que obtiene un error más pequeño. Como se puede ver en la imagen anterior, se logran muy buenos resultados en este proceso, obteniendo un error menor a `0.1`. Para finalizar la calibración, simplemente se deja de apuntar al tablero.
 
-FOTO -> RMS bajo
+Además, durante la calibración se muestra en el visor 3D el sistema de referencia en el tablero y las esquinas detectadas.
+
+![WhatsApp Image 2024-05-05 at 19 15 22](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/232866f1-309a-4d3b-8fdf-c0f997a29f65)
 
 Una vez la cámara está calibrada, ya está preparada para la detección de la baliza. En pantalla aperece que la cámara está detectando, buscando la baliza:
 
-FOTO -> DETECTING sin baliza
+![WhatsApp Image 2024-05-05 at 19 15 30](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/c0b8ba45-614b-46a4-8056-64f53a921e32)
 
-Cuando consigue detectar la baliza, sobre ella se pintan el sistema de referencia, el identificador y el perímetro de la baliza. Paralelamente se muetra la representación 3D de la posción de la cámara relativa a la valiza en en ese instante.
+Cuando consigue detectar la baliza, sobre ella se pintan el sistema de referencia, el identificador y el perímetro de la baliza. Paralelamente se muetra la representación 3D de la posción de la cámara relativa a la baliza en en ese instante.
 
-FOTO -> baliza detectada con el SR y el visor con la posicion de la camara
+![image](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/983bbff1-cd1b-4b86-91f8-eb784d934f19)
 
 # 7. Resultados
 
