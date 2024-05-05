@@ -32,7 +32,7 @@ El siguiente paso en encontrar la posición relativa de la cámara respecto de l
 
 Una vez que he determinado la posición de la cámara mediante los vectores de traslación y rotación proporcionados por `cv2.solvePnP()`, dibujo los ejes del sistema de referencia sobre la baliza utilizando la función `cv2.drawFrameAxes()`. Estos ejes tienen como origen el centro de la baliza, considerado como (0,0,0).
 
-![WhatsApp Image 2024-05-05 at 19 25 27](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/ed862217-b847-4ad0-9b9f-6750e2897c2b)
+![WhatsApp Image 2024-05-05 at 19 16 21](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/9e0153c1-34ee-44ef-9d50-9b63885efc45)
 
 # 5. Representación 3D 
 
