@@ -14,8 +14,7 @@ El primer paso del algoritmo es la calibración de la cámara. Para ello, he uti
 
 FOTOOOO -> TABLERO
 
-Además, he seguido el tutorial de OpenCV ([tutorial](https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html)
-) para calibrar la cámara, que incluye los siguientes pasos:
+Además, he seguido el tutorial de OpenCV ([tutorial](https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html)) para calibrar la cámara, que incluye los siguientes pasos:
 
 - Detectar las esquinas del tablero con la función `cv2.findChessboardCorners()`.
 - Dibujar las esquinas del tablero detectadas usando `cv2.drawChessboardCorners()`.
