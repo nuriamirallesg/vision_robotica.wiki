@@ -14,7 +14,7 @@ El primer paso del algoritmo es la calibración de la cámara. Para ello, he uti
 
 ![WhatsApp Image 2024-05-05 at 19 25 27](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/274c79b5-af4f-40fd-8bf4-736523c51f83)
 
-Además, he seguido el ([tutorial de OpenCV](https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html)) para calibrar la cámara, que incluye los siguientes pasos:
+Además, he seguido el [tutorial de OpenCV](https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html) para calibrar la cámara, que incluye los siguientes pasos:
 
 - Detectar las esquinas del tablero con la función `cv2.findChessboardCorners()`.
 - Dibujar las esquinas del tablero detectadas usando `cv2.drawChessboardCorners()`.
@@ -32,18 +32,19 @@ El siguiente paso en encontrar la posición relativa de la cámara respecto de l
 
 Una vez que he determinado la posición de la cámara mediante los vectores de traslación y rotación proporcionados por `cv2.solvePnP()`, dibujo los ejes del sistema de referencia sobre la baliza utilizando la función `cv2.drawFrameAxes()`. Estos ejes tienen como origen el centro de la baliza, considerado como (0,0,0).
 
-FOTO -> ejes sobre la baliza, identidicadros y perimetro
+![WhatsApp Image 2024-05-05 at 19 25 27](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/ed862217-b847-4ad0-9b9f-6750e2897c2b)
 
 # 5. Representación 3D 
 
 Para terminar, he generado una representación en 3D en tiempo real que muestra la posición del perímetro de la baliza y sus ejes de coordenadas.
 Además, he incluido la posición de la cámara relativa a la baliza mediante la construcción de una pirámide que apunta hacia la escena, cuya punta representa el centro óptico. Esto ha sido realizado utilizando la biblioteca matplotlib.
 
-FOTO -> visor 3d sin estela
+![WhatsApp Image 2024-05-05 at 19 16 49](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/204007a8-36bd-43b4-bff7-a90830ee349d)
 
 También, he trazado una estela que visualiza la trayectoria de la posición de la cámara en los últimos 20 frames hasta el frame actual.
 
-FOTO -> visor 3d con estela
+![WhatsApp Image 2024-05-05 at 19 17 54](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/61785243-e9b9-4da4-8907-26d546d13dfd)
+
 
 # 6. Funcionamiento del sistema
 
