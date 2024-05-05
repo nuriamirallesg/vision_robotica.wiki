@@ -75,6 +75,8 @@ Cuando consigue detectar la baliza, sobre ella se pintan el sistema de referenci
 
 A continuación, se puede acceder al enlace con el vídeo del resultado:
 
+[Vídeo](https://youtu.be/GU2iV90MDsg)
+
 
 
 
