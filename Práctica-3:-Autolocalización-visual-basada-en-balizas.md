@@ -1,6 +1,6 @@
 # 1. Introducción
 
-El objetivo de esta práctica es desarrollar un algoritmo de autolocalización visual 3D basado en balizas. Se busca determinar la posición relativa (posición y orientación) de una cámara con respecto a una baliza en tiempo real. Este algoritmo se basa en la técnica de Perspective-n-Points (PnP), implementada utilizando la librería OpenCV. Se utilizará una baliza de Aruco como referencia y una webcam.
+El objetivo de esta práctica es desarrollar un algoritmo de autolocalización visual 3D basado en balizas. Se busca determinar la posición y orientación relativa  de una cámara con respecto a una baliza en tiempo real. Este algoritmo se basa en la técnica de Perspective-n-Points (PnP), implementada utilizando la librería OpenCV. Se utilizará una baliza de ArUcO como referencia y una webcam.
 
 Para lograr este objetivo, he seguido los siguientes pasos:
 - Calibración de la cámara
