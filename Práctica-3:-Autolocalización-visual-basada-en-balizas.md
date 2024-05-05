@@ -30,7 +30,7 @@ FOTO -> baliza utilizada
 
 El siguiente paso en encontrar la posición relativa de la cámara respecto de la baliza usando la técnica Perspective-n-Point. Para esto, he empleado la función de OpenCV `cv2.solvePnP()`. Esta función calcula la posición y orientación de la cámara en relación con la baliza, utilizando los puntos 3D conocidos de la baliza y sus correspondientes proyecciones 2D en la imagen.
 
-Una vez que he determinado la posición de la cámara mediante los vectores de traslación y rotación proporcionados por cv2.solvePnP(), dibujo los ejes del sistema de referencia sobre la baliza utilizando la función cv2.drawFrameAxes(). Estos ejes tienen como origen el centro de la baliza, considerado como (0,0,0).
+Una vez que he determinado la posición de la cámara mediante los vectores de traslación y rotación proporcionados por `cv2.solvePnP()`, dibujo los ejes del sistema de referencia sobre la baliza utilizando la función `cv2.drawFrameAxes()`. Estos ejes tienen como origen el centro de la baliza, considerado como (0,0,0).
 
 FOTO -> ejes sobre la baliza, identidicadros y perimetro
 
