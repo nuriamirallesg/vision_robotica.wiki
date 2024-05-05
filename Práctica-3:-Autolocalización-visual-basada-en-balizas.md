@@ -29,11 +29,13 @@ Una vez que la cámara encuentra el tablero de ajedrez, comienza la calibración
 
 FOTO -> CALIBRATION con los corners detectados
 
-Para obtener la mejor calibración posible, voy guardando los resultados de la calibración que obtiene un error más pequeño. Para finalizar la calibración, simplemente se deja de apuntar al tablero.
+Para obtener la mejor calibración posible, se van guardando los resultados de la calibración que obtiene un error más pequeño. Se logran muy buenos resultados en la calibración, obteniendo un error de 0.1. Para finalizar la calibración, simplemente se deja de apuntar al tablero.
+
+FOTO -> RMS bajo
 
 # 3. Detección de la baliza
 
-
+Con la cámara calibrada, el siguiente paso es detectar la baliza de ArUcO
 
 
 
