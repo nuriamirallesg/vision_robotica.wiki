@@ -12,7 +12,7 @@ Para lograr este objetivo, he seguido los siguientes pasos:
 
 El primer paso del algoritmo es la calibración de la cámara. Para ello, he utilizado una plantilla de un tablero de ajedrez de 10x7 con escaques de 25mm proporcionada por OpenCV:
 
-FOTOOOO -> TABLERO
+![WhatsApp Image 2024-05-05 at 19 25 27](https://github.com/nuriamirallesg/vision_robotica/assets/149503438/274c79b5-af4f-40fd-8bf4-736523c51f83)
 
 Además, he seguido el ([tutorial de OpenCV](https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html)) para calibrar la cámara, que incluye los siguientes pasos:
 
