@@ -47,7 +47,7 @@ FOTO -> visor 3d con estela
 
 # 6. Funcionamiento del sistema
 
-Este sistema funciona en tiempo en tiempo real mediante el uso de una webcam. Cuando se activa la cámara, lo primero que hace es buscar las esquinas del tablero de ajedrez. La detección de la baliza no puede comenzar hasta que la cámara esté calibrada. Si la cámara no detecta el tablero, se muestra en pantalla que necesita ser calibrada:
+Este sistema funciona en tiempo real mediante el uso de una webcam. Cuando se activa la cámara, lo primero que hace es buscar las esquinas del tablero de ajedrez. La detección de la baliza no puede comenzar hasta que la cámara esté calibrada. Si la cámara no detecta el tablero, se muestra en pantalla que necesita ser calibrada:
 
 FOTO -> NEED CALIBRATION
  
@@ -55,13 +55,15 @@ Una vez que la cámara encuentra el tablero de ajedrez, comienza la calibración
 
 FOTO -> CALIBRATION con los corners detectados
 
-Para obtener la mejor calibración posible, se van guardando los resultados de la calibración que obtiene un error más pequeño. Se logran muy buenos resultados en la calibración, obteniendo un error de `0.1`. Para finalizar la calibración, simplemente se deja de apuntar al tablero.
+Para obtener la mejor calibración posible, se van guardando el resultado que obtiene un error más pequeño. Se logran muy buenos resultados en este proceso, obteniendo un error de `0.1`. Para finalizar la calibración, simplemente se deja de apuntar al tablero.
 
 FOTO -> RMS bajo
 
-Una vez la cámara está calibrada, ya está preparada para la detección de la baliza. En pantalla aperece que la cámara esta detectando, buscando la baliza:
+Una vez la cámara está calibrada, ya está preparada para la detección de la baliza. En pantalla aperece que la cámara está detectando, buscando la baliza:
 
 FOTO -> DETECTING sin baliza
 
+Cuando consigue detectar la baliza, sobre ella se pinta el sistema de referencia, el identificador y el perímetro de la baliza. Paralelamente se muetra la representación 3D de la posción de la cámara relativa a la valiza en en ese instante.
 
+FOTO -> baliza detectada con el SR y el visor con la posicion de la camara
 
