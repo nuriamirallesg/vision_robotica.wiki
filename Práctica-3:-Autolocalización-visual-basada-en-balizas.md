@@ -34,14 +34,20 @@ Una vez que he determinado la posición de la cámara mediante los vectores de t
 
 FOTO -> ejes sobre la baliza, identidicadros y perimetro
 
-# 5. Representación 3D
+# 5. Representación 3D 
 
-Para terminar, 
+Para terminar, he generado una representación en 3D en tiempo real que muestra la posición del perímetro de la baliza y sus ejes de coordenadas.
+Además, he incluido la posición de la cámara relativa a la baliza mediante la construcción de una pirámide que apunta hacia la escena, cuya punta representa el centro óptico. Esto ha sido realizado utilizando la biblioteca matplotlib.
 
+FOTO -> visor 3d sin estela
+
+También, he trazado una estela que visualiza la trayectoria de la posición de la cámara en los últimos 20 frames hasta el frame actual.
+
+FOTO -> visor 3d con estela
 
 # 6. Funcionamiento del sistema
 
-Cuando se activa la cámara, lo primero que hace es buscar las esquinas del tablero de ajedrez. La detección de la baliza no puede comenzar hasta que la cámara esté calibrada. Si la cámara no detecta el tablero, se muestra en pantalla que necesita ser calibrada:
+Este sistema funciona en tiempo en tiempo real mediante el uso de una webcam. Cuando se activa la cámara, lo primero que hace es buscar las esquinas del tablero de ajedrez. La detección de la baliza no puede comenzar hasta que la cámara esté calibrada. Si la cámara no detecta el tablero, se muestra en pantalla que necesita ser calibrada:
 
 FOTO -> NEED CALIBRATION
  
